@@ -1,0 +1,19 @@
+PLP A4 DATA FINDINGS
+
+STUDENT EDA (exact supplied generator, n=1200)
+Mean average score: 72.01
+Median average score: 71.67
+Attendance/average-score correlation: 0.359
+Study-hours/average-score correlation: 0.704
+
+DUKA ELECTRONICS (exact supplied generator, n=1000)
+Total revenue: KES 71,792,500
+Top branch: Nairobi (KES 26,106,100)
+Lowest branch: Eldoret (KES 8,844,200)
+Top product by revenue: Laptop (KES 41,535,000)
+Top product by units: Tablet (691 units)
+Best month: 2026-04 (KES 13,518,300)
+Lowest month: 2026-06 (KES 10,903,400)
+Premium online orders in Nairobi/Mombasa: 83
+
+All Duka values are generated from the exact practical code supplied by the student. Revenue is not profit; no cost or margin fields are present.

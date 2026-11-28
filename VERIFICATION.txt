@@ -1,0 +1,9 @@
+VERIFICATION
+Student rows: 1200
+Student columns: ['student_id', 'county', 'school_type', 'gender', 'attendance_rate', 'study_hours', 'math', 'english', 'science', 'average_score']
+Duka rows: 1000
+Duka columns: ['order_id', 'order_date', 'branch', 'product', 'quantity', 'channel', 'unit_price']
+Duka generator: exact supplied code logic applied (seed=2026, n=1000)
+Duka branch counts: {'Nairobi': 376, 'Mombasa': 186, 'Nakuru': 162, 'Kisumu': 159, 'Eldoret': 117}
+Duka products: ['Charger', 'Headphones', 'Laptop', 'Phone', 'Tablet']
+Duka date range: 2026-01-01 to 2026-06-29
