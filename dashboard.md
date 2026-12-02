@@ -12,6 +12,6 @@ A live public Looker Studio dashboard cannot be published from this offline deli
 7. Use **Share → Manage access** to enable public link access if permitted by your institution.
 8. Paste the public URL below and add screenshots to `dashboard_screenshots/`.
 
-**Public dashboard URL:** _Add after publishing._
+**Public dashboard URL:** https://datastudio.google.com/reporting/5b8b796a-b6df-4e11-aed6-94188ea8146a
 
-**Screenshots:** _Add exported screenshots after publishing._
+**Screenshots:** uploaded above

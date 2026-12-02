@@ -1,1 +1,1 @@
-Place two screenshots of the published Looker Studio dashboard in this folder.
+uploaded dashboard screenshots files
